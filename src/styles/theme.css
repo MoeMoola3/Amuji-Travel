@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  
+  /* Adding these generic aliases directly */
+  --font-family-serif: "Playfair Display", serif;
+  --font-family-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-family-sans);
+}
+
+body {
+  background-color: #FDFBF7;
+  color: #031E23;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Hide scrollbar for clean premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FDFBF7;
+}
+::-webkit-scrollbar-thumb {
+  background: #C1A68D;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #031E23;
+}
